@@ -2,8 +2,8 @@
 # links scap; the app updates itself (Velopack), so the cask says auto_updates and `brew upgrade` leaves it alone.
 # build.sh --push writes version and sha256 at each release.
 cask "supercapture" do
-  version "1.0.467"
-  sha256 "7f8af58468bb7d6aa5b92c4a09e2a4a4ecd0054d728c28bf7feafbab7914de89"
+  version "1.0.468"
+  sha256 "48f9b6ff4eb6c8646c6bfd1b93bdf85cb6e257594f573803633276c9e34ae10a"
 
   url "https://github.com/supercapture/releases/releases/download/v#{version}/SuperCapture-osx-Portable.zip",
       verified: "github.com/supercapture/releases/"
